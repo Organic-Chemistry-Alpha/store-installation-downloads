@@ -1,0 +1,87 @@
+# Organic Chemistry Alpha und LidocaineShop
+
+[Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md)
+
+Laden Sie das vollständige Installationspaket für den gewünschten Shop kostenlos herunter. Beide Pakete sind ohne GitHub-Konto, Bestellung oder Zahlung erhältlich.
+
+| Shop | Inhalt des Pakets | Download |
+|---|---|---|
+| Organic Chemistry Alpha | WooCommerce-Shop mit 133 Produkten, 151 Varianten, Fotos und Videos | [OCA 1.0.0 herunterladen (ZIP, 502,5 MB)](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/Organic-Chemistry-Alpha-1.0.0.zip) |
+| LidocaineShop | Katalog mit Suche nach Name und CAS-Nummer, 589 Beiträgen, 28 Seiten und Urlaubsmodus | [LidocaineShop 1.0.0 herunterladen (ZIP, 528,8 MB)](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/LidocaineShop-1.0.0.zip) |
+
+**[Vollständige WordPress-Installationsanleitung herunterladen (PDF, 9 Seiten)](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/WordPress-1.0.0-DE.pdf)**
+
+Beginnen Sie mit einer neuen WordPress-Einzelinstallation und einer leeren Datenbank. Entpacken Sie die ZIP-Datei, kopieren Sie den Inhalt von `wordpress/` in das Web-Stammverzeichnis der Domain und schließen Sie die WordPress-Installation ab. Öffnen Sie im Dashboard **Werkzeuge → Wydanie sklepu → Uruchom lub wznów import** (Import starten oder fortsetzen). Speichern Sie nach **Import zakończony** (Import abgeschlossen) die Permalinks. Die Anleitung behandelt auch Managed Hosting, die Prüfung beider Shops und die Wiederherstellung.
+
+## Was würde der Nachbau durch eine Agentur kosten?
+
+Das Modell vom 3. Dezember 2026 setzt **260–450 Stunden für Organic Chemistry Alpha** und **180–320 Stunden für LidocaineShop** an. Die folgenden Beträge schätzen den Aufwand für die Neuentwicklung vergleichbarer Websites vor Steuern. Beide fertigen ZIP-Dateien sind **kostenlos**.
+
+| Markt | Stundensatz | Organic Chemistry Alpha | LidocaineShop | Beide Projekte zusammen¹ |
+|---|---:|---:|---:|---:|
+| Polen | 200–250 PLN | 52.000–112.500 PLN | 36.000–80.000 PLN | **88.000–192.500 PLN** |
+| Deutschland | 130–160 EUR | 33.800–72.000 EUR | 23.400–51.200 EUR | **57.200–123.200 EUR** |
+| USA | 175–250 USD | 45.500–112.500 USD | 31.500–80.000 USD | **77.000–192.500 USD** |
+
+| Leistungsumfang | OCA, Stunden | LidocaineShop, Stunden |
+|---|---:|---:|
+| Analyse, Konzeption und Inhaltsstruktur | 35–60 | 25–45 |
+| Theme, Katalog und Benutzeroberfläche | 60–100 | 40–70 |
+| Funktionen, Integrationen und Daten | 95–170 | 65–115 |
+| Lokalisierung, Tests und Übergabe | 70–120 | 50–90 |
+
+¹ Die Untergrenze ergibt sich aus der niedrigeren Stundenzahl und dem niedrigeren Satz. Für die Obergrenze gelten beide Höchstwerte. Die Summe setzt zwei getrennte Aufträge voraus (440–770 Stunden). Werden Module gemeinsam genutzt, kann der Aufwand sinken. Die veröffentlichten Sätze gelten für unterschiedliche Leistungsstufen, teils mit Wartungsvertrag. Die Stunden sind Planungsannahmen. Ein verbindliches Angebot setzt einen festgelegten Leistungsumfang voraus. Marken- und Domainwert, lizenzierte Inhalte, Wartung, Werbung und Transaktionsgebühren sind ausgenommen.
+
+Ursprüngliche Modelle für [OCA](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store/blob/main/README.de.md) und [LidocaineShop](https://github.com/Organic-Chemistry-Alpha/lidocaineshop-community-store/blob/main/README.de.md). Beispiele für die Stundensätze stammen von [Webinity](https://webinity.com/pl/cennik/), [Fluri](https://fluri.pl/programista-wordpress/), [wp-agentur.de](https://wp-agentur.de/leistungen/preise/) und [Your WP Guy](https://ishouldbeyourwpguy.com/woocommerce-developer/).
+
+## Lizenzen
+
+**Der Installer und der Community-Code stehen unter der GNU GPL Version 2 oder jeder späteren Version (`GPL-2.0-or-later`).** Die Datei [LICENSE](LICENSE) enthält denselben vollständigen GPLv2-Text wie beide ZIP-Dateien. Wer das Paket kostenlos herunterlädt, erhält die in der Dokumentation für Erwerber genannten Rechte. GPL-Code darf nach den Bedingungen der GPL verwendet, geändert und auch gegen Entgelt weitergegeben werden.
+
+Die OCA-Flaggensymbole stehen unter der MIT-Lizenz. Das Theme Bute von LidocaineShop basiert auf Exmoor. Die Rechte an beiden Themes liegen bei Automattic. Für das Theme-Foto und die Schriftarten gelten eigene Lizenzen. Der Herausgeber gewährt das nicht ausschließliche Recht, seine eigenen Beschreibungen, Produktfotos und Videos auf das eigene Hosting zu kopieren und im eigenen Shop zu verwenden. Die jeweiligen Bedingungen stehen auch unter `Dokumentacja/Licencje-PL.md` in jeder ZIP-Datei. [Bedingungen für OCA](NOTICE-Organic-Chemistry-Alpha.md#deutsch) · [Bedingungen für LidocaineShop](NOTICE-LidocaineShop.md#deutsch).
+
+## Freiwillige Unterstützung
+
+Wenn Sie meine Arbeit unterstützen möchten, wählen Sie einen beliebigen Betrag und in Ihrer Wallet das bei der Adresse angegebene Netzwerk. Der Beitrag ist freiwillig.
+
+**Bitcoin (BTC)**
+
+```text
+bc1qr0t3ywad27slskh89ew0sk9h02ktgaasmf89dy
+```
+
+**Litecoin (LTC)**
+
+```text
+ltc1qp6fxlnxz64m8m9kptphkssfztw7zndcwkr4j9a
+```
+
+**Monero (XMR)**
+
+```text
+8BXaYVpKeYk7Yk6SuQhVHnBqJ2nVn6A9fQMFzqkPT5Sw7t6n7C9M56S56KK4pNpfDRKrnaf3TRRhbDzbYbmsNmajQEjw9kY
+```
+
+**Tether (USDT) im TRON-Netzwerk (TRC-20)**
+
+```text
+TBqmpFoiuLSVcmh9NeEgP7MJx4Gfeq5x1Q
+```
+
+[Umrechner für freiwillige Beiträge herunterladen (HTML)](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/Unterstuetzungsrechner.html). Öffnen Sie die Datei im Browser und geben Sie einen Betrag in PLN ein. Der Rechner zeigt den ungefähren Gegenwert in EUR, USD, BTC, LTC, XMR oder USDT.
+
+## SHA-256-Prüfsummen
+
+Vergleichen Sie die Prüfsumme Ihrer Datei mit dem Wert unter dem passenden Dateinamen.
+
+`Organic-Chemistry-Alpha-1.0.0.zip`
+
+```text
+989e1ed2f93c2230ecf912342ddf9665cbbf9be40ce36d7fae77bfa0d0286536
+```
+
+`LidocaineShop-1.0.0.zip`
+
+```text
+7f0e420764d3feab3a7426a8a48d5576d915bf09911e4d84bfcaccb8c2251ef0
+```
