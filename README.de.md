@@ -13,6 +13,28 @@ Laden Sie das vollständige Installationspaket für den gewünschten Shop kosten
 
 Beginnen Sie mit einer neuen WordPress-Einzelinstallation und einer leeren Datenbank. Entpacken Sie die ZIP-Datei, kopieren Sie den Inhalt von `wordpress/` in das Web-Stammverzeichnis der Domain und schließen Sie die WordPress-Installation ab. Öffnen Sie im Dashboard **Werkzeuge → Wydanie sklepu → Uruchom lub wznów import** (Import starten oder fortsetzen). Speichern Sie nach **Import zakończony** (Import abgeschlossen) die Permalinks. Die Anleitung behandelt auch Managed Hosting, die Prüfung beider Shops und die Wiederherstellung.
 
+## Live-Demos und Videorundgänge
+
+Die Demos zeigen beide Vollversionen 1.0.0 aus Sicht der Besucher nach dem Import in WordPress. Sie lassen sich auf dem Smartphone oder Computer ohne Installation und Anmeldung öffnen. Beide MP4-Videos enthalten eingeblendete polnische Texte (H.264, 1920 × 1080, 30 Bilder/s).
+
+### Organic Chemistry Alpha
+
+[Shop öffnen](https://organic-chemistry-alpha-podglad.lxlewy.chatgpt.site/) · [Video ansehen (40 s)](https://organic-chemistry-alpha-podglad.lxlewy.chatgpt.site/film/Organic-Chemistry-Alpha-1.0.0.mp4) · [MP4 aus diesem Repository herunterladen (4,6 MB)](./Organic-Chemistry-Alpha-1.0.0.mp4?raw=1)
+
+Die Vollversion enthält **133 WooCommerce-Produkte und 151 Varianten**. Die Suche nach `pompa` führt zur Produktseite **Pompa próżniowa z eksykatorem** (Vakuumpumpe mit Exsikkator). Beim Erhöhen der Menge von einem auf zwei Stück aktualisiert sich der Warenwert von 370 € auf **740 €**. Der Warenkorb speichert die Auswahl im Browser. Für Bestellungen und Zahlungen ist eine eigene Installation erforderlich. Unter **Modele** (Modelle) lässt sich Essigsäure (`64-19-7`) aufrufen. Das 3D-Modell ist drehbar. Über **MEP** öffnet sich die Karte des molekularen elektrostatischen Potenzials.
+
+**Im Video**  
+0:00 Startseite · 0:06 Suche · 0:12 Produktdetails · 0:18 Warenkorb · 0:23 Katalog mit 22 Geräten · 0:29 3D-Modell · 0:34 MEP-Karte.
+
+### LidocaineShop
+
+[Katalog öffnen](https://lidocaineshop-podglad.lxlewy.chatgpt.site/) · [Video ansehen (36 s)](https://lidocaineshop-podglad.lxlewy.chatgpt.site/film/LidocaineShop-1.0.0.mp4) · [MP4 aus diesem Repository herunterladen (3,9 MB)](./LidocaineShop-1.0.0.mp4?raw=1)
+
+Nach dem Import öffnet sich die Startseite als Katalog im Urlaubsmodus. Die Suche nach `94-09-7` liefert zwei Einträge, die zur jeweiligen Seite im PDF-Katalog führen. Unter **Urządzenia** (Geräte) können die Glasreaktoren **SF-50L** und **SF-100L** ausgewählt werden. Mit **Porównaj** (vergleichen) lassen sich Fassungsvermögen, Leistung, Stromversorgung und Preis gegenüberstellen. Auf der Detailseite eines Reaktors steht das PDF-Datenblatt in acht Sprachen zum Download bereit.
+
+**Im Video**  
+0:00 Startseite · 0:06 CAS-Suche · 0:12 drei Gerätegruppen · 0:18 Reaktorauswahl · 0:23 Vergleich · 0:30 PDF-Dokumentation.
+
 ## Was würde der Nachbau durch eine Agentur kosten?
 
 Das Modell vom 3. Dezember 2026 setzt **260–450 Stunden für Organic Chemistry Alpha** und **180–320 Stunden für LidocaineShop** an. Die folgenden Beträge schätzen den Aufwand für die Neuentwicklung vergleichbarer Websites vor Steuern. Beide fertigen ZIP-Dateien sind **kostenlos**.
