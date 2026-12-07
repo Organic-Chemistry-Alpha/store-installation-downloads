@@ -1,3 +1,7 @@
+[![Przejdź do sklepu Organic Chemistry Alpha](./organic-chemistry-alpha-banner.jpg)](https://organicchemistryalpha.com/)
+
+[![Przejdź do sklepu LidocaineShop](./lidocaineshop-banner.jpg)](https://lidocaineshop.com/)
+
 # Organic Chemistry Alpha i LidocaineShop
 
 [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md)
