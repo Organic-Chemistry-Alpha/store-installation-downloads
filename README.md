@@ -2,18 +2,26 @@
 
 [![Przejdź do sklepu LidocaineShop](./lidocaineshop-banner.svg)](https://lidocaineshop.com/)
 
+[![Organic Chemistry Alpha Coin · OCAMOL · Solana Mainnet](./ocamol-banner.webp)](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide)
+
+**Poradniki OCAMOL (PDF)** &nbsp; ⭐ [Polski](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide/blob/main/OCAMOL-PL.pdf) · ⭐ [English](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide/blob/main/OCAMOL-EN.pdf) · ⭐ [Deutsch](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide/blob/main/OCAMOL-DE.pdf) · ⭐ [Українська](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide/blob/main/OCAMOL-UK.pdf)
+
 # Organic Chemistry Alpha i LidocaineShop
 
 [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md)
 
 Pobierz bezpłatnie pełne wydanie instalacyjne wybranego sklepu. Obie paczki są dostępne bez konta GitHub, zamówienia i wpłaty.
 
+Wydanie 1.1.0 z 7 grudnia 2026 r. W obu instalatorach jest lokalna biblioteka 86 kompletów ilustracji 2D, 3D i MEP.
+
 | Sklep | Co zawiera paczka | Pobieranie |
 |---|---|---|
-| Organic Chemistry Alpha | Sklep WooCommerce ze 133 produktami i 151 wariantami, zdjęciami i filmami | [Pobierz OCA 1.0.0 (ZIP, 502,5 MB)](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/Organic-Chemistry-Alpha-1.0.0.zip) |
-| LidocaineShop | Katalog z wyszukiwaniem po nazwie i numerze CAS, 589 wpisami, 28 stronami i trybem wakacyjnym | [Pobierz LidocaineShop 1.0.0 (ZIP, 528,8 MB)](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/LidocaineShop-1.0.0.zip) |
+| [Organic Chemistry Alpha](https://organicchemistryalpha.com/) | Sklep WooCommerce, 135 produktów, 151 wariantów, zdjęcia, sekcja naukowa, filmy, asystent i komunikatory. | [Pobierz · ZIP 990,7 MB](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.1.0/Organic-Chemistry-Alpha-1.1.0.zip) |
+| [LidocaineShop](https://lidocaineshop.com/) | Katalog i fotoblog, 664 wpisy, 28 stron, wyszukiwanie po CAS, sekcja naukowa, filmy, asystent i komunikatory. | [Pobierz · ZIP 872,9 MB](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.1.0/LidocaineShop-1.1.0.zip) |
 
-**[Pobierz pełny poradnik instalacji na WordPressie (PDF, 9 stron)](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/WordPress-1.0.0-PL.pdf)**
+[Instrukcja własnych kluczy API, kontaktu, poczty i płatności](./Klucze-i-integracje-PL.md) · [Sumy SHA-256 obu ZIP-ów](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.1.0/SHA256SUMS.txt)
+
+[Poradnik instalacji z wydania 1.0.0 (PDF, 9 stron). Dla nowego wydania zacznij od pliku ZACZNIJ-TUTAJ.md w ZIP-ie.](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/WordPress-1.0.0-PL.pdf)
 
 Instaluj na nowej, pojedynczej witrynie z pustą bazą. Rozpakuj ZIP, wgraj zawartość katalogu `wordpress/` do katalogu domeny i przejdź instalację WordPressa. W kokpicie wybierz **Narzędzia → Wydanie sklepu → Uruchom lub wznów import**. Po komunikacie **Import zakończony** zapisz bezpośrednie odnośniki. Poradnik obejmuje także hosting zarządzany, testy obu sklepów i powrót do poprzedniej witryny.
 
@@ -96,18 +104,9 @@ TBqmpFoiuLSVcmh9NeEgP7MJx4Gfeq5x1Q
 
 [Pobierz przelicznik dobrowolnej wpłaty (HTML)](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/Przelicznik-wsparcia.html). Otwórz plik w przeglądarce i wpisz kwotę w PLN, aby przeliczyć ją na EUR, USD, BTC, LTC, XMR lub USDT.
 
-## Sumy kontrolne SHA-256
+## Weryfikacja pobranych paczek
 
-Porównaj wynik dla pobranego pliku z wartością przy jego nazwie.
+[Sumy SHA-256 obu ZIP-ów](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.1.0/SHA256SUMS.txt)
 
-`Organic-Chemistry-Alpha-1.0.0.zip`
-
-```text
-989e1ed2f93c2230ecf912342ddf9665cbbf9be40ce36d7fae77bfa0d0286536
-```
-
-`LidocaineShop-1.0.0.zip`
-
-```text
-7f0e420764d3feab3a7426a8a48d5576d915bf09911e4d84bfcaccb8c2251ef0
-```
+- `Organic-Chemistry-Alpha-1.1.0.zip` — `48eb6d4485bc8afe7b28e1115d6a6b2237283f9b87e8a94c3b2eade39a348dfd`
+- `LidocaineShop-1.1.0.zip` — `6d52a9047d03a198331e1dba67bdb6ea76added64fbf2ed67729e77c66d5ec42`

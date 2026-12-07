@@ -1,15 +1,27 @@
+[![Zum Shop Organic Chemistry Alpha](./organic-chemistry-alpha-banner.svg)](https://organicchemistryalpha.com/)
+
+[![Zum Shop LidocaineShop](./lidocaineshop-banner.svg)](https://lidocaineshop.com/)
+
+[![Organic Chemistry Alpha Coin · OCAMOL · Solana Mainnet](./ocamol-banner.webp)](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide)
+
+**OCAMOL-Anleitungen (PDF)** &nbsp; ⭐ [Polski](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide/blob/main/OCAMOL-PL.pdf) · ⭐ [English](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide/blob/main/OCAMOL-EN.pdf) · ⭐ [Deutsch](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide/blob/main/OCAMOL-DE.pdf) · ⭐ [Українська](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide/blob/main/OCAMOL-UK.pdf)
+
 # Organic Chemistry Alpha und LidocaineShop
 
 [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md)
 
 Laden Sie das vollständige Installationspaket für den gewünschten Shop kostenlos herunter. Beide Pakete sind ohne GitHub-Konto, Bestellung oder Zahlung erhältlich.
 
-| Shop | Inhalt des Pakets | Download |
-|---|---|---|
-| Organic Chemistry Alpha | WooCommerce-Shop mit 133 Produkten, 151 Varianten, Fotos und Videos | [OCA 1.0.0 herunterladen (ZIP, 502,5 MB)](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/Organic-Chemistry-Alpha-1.0.0.zip) |
-| LidocaineShop | Katalog mit Suche nach Name und CAS-Nummer, 589 Beiträgen, 28 Seiten und Urlaubsmodus | [LidocaineShop 1.0.0 herunterladen (ZIP, 528,8 MB)](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/LidocaineShop-1.0.0.zip) |
+Version 1.1.0 vom 7. Dezember 2026. Beide Installationspakete enthalten 86 lokale Bildsätze mit 2D-, 3D- und MEP-Ansicht.
 
-**[Vollständige WordPress-Installationsanleitung herunterladen (PDF, 9 Seiten)](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/WordPress-1.0.0-DE.pdf)**
+| Shop | Paketinhalt | Download |
+|---|---|---|
+| [Organic Chemistry Alpha](https://organicchemistryalpha.com/) | WooCommerce-Shop mit 135 Produkten und 151 Varianten, Produktfotos, Wissenschaftsbereich, Videos, lokalem Assistenten und Messenger-Schaltflächen. | [Herunterladen · ZIP 990,7 MB](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.1.0/Organic-Chemistry-Alpha-1.1.0.zip) |
+| [LidocaineShop](https://lidocaineshop.com/) | Katalog und Fotoblog mit 664 Beiträgen, 28 Seiten, CAS-Suche, Wissenschaftsbereich, Videos, lokalem Assistenten und Messenger-Schaltflächen. | [Herunterladen · ZIP 872,9 MB](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.1.0/LidocaineShop-1.1.0.zip) |
+
+[Eigene API-Schlüssel, Messenger, E-Mail und Zahlungen einrichten (Polnisch)](./Klucze-i-integracje-PL.md) · [SHA-256-Prüfsummen für beide ZIP-Dateien](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.1.0/SHA256SUMS.txt)
+
+[Installationsanleitung für Version 1.0.0 (PDF, 9 Seiten). Für das aktuelle Paket zunächst ZACZNIJ-TUTAJ.md im ZIP-Archiv öffnen.](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/WordPress-1.0.0-DE.pdf)
 
 Beginnen Sie mit einer neuen WordPress-Einzelinstallation und einer leeren Datenbank. Entpacken Sie die ZIP-Datei, kopieren Sie den Inhalt von `wordpress/` in das Web-Stammverzeichnis der Domain und schließen Sie die WordPress-Installation ab. Öffnen Sie im Dashboard **Werkzeuge → Wydanie sklepu → Uruchom lub wznów import** (Import starten oder fortsetzen). Speichern Sie nach **Import zakończony** (Import abgeschlossen) die Permalinks. Die Anleitung behandelt auch Managed Hosting, die Prüfung beider Shops und die Wiederherstellung.
 
@@ -92,18 +104,9 @@ TBqmpFoiuLSVcmh9NeEgP7MJx4Gfeq5x1Q
 
 [Umrechner für freiwillige Beiträge herunterladen (HTML)](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/Unterstuetzungsrechner.html). Öffnen Sie die Datei im Browser und geben Sie einen Betrag in PLN ein. Der Rechner zeigt den ungefähren Gegenwert in EUR, USD, BTC, LTC, XMR oder USDT.
 
-## SHA-256-Prüfsummen
+## Downloads prüfen
 
-Vergleichen Sie die Prüfsumme Ihrer Datei mit dem Wert unter dem passenden Dateinamen.
+[SHA-256-Prüfsummen für beide ZIP-Dateien](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.1.0/SHA256SUMS.txt)
 
-`Organic-Chemistry-Alpha-1.0.0.zip`
-
-```text
-989e1ed2f93c2230ecf912342ddf9665cbbf9be40ce36d7fae77bfa0d0286536
-```
-
-`LidocaineShop-1.0.0.zip`
-
-```text
-7f0e420764d3feab3a7426a8a48d5576d915bf09911e4d84bfcaccb8c2251ef0
-```
+- `Organic-Chemistry-Alpha-1.1.0.zip` — `48eb6d4485bc8afe7b28e1115d6a6b2237283f9b87e8a94c3b2eade39a348dfd`
+- `LidocaineShop-1.1.0.zip` — `6d52a9047d03a198331e1dba67bdb6ea76added64fbf2ed67729e77c66d5ec42`
