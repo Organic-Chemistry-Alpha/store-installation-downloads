@@ -10,6 +10,8 @@
 
 [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md)
 
+> **[OCA Science Studio](https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=pl)** · Obróć cząsteczkę w 3D i porównaj ją z mapą potencjału elektrostatycznego. [Wesprzyj rozwój Studio na Patronite](https://patronite.pl/oca-science-studio). Wpłaty finansują bezpłatne narzędzia edukacyjne i weryfikację modeli.
+
 Pobierz bezpłatnie pełne wydanie instalacyjne wybranego sklepu. Obie paczki są dostępne bez konta GitHub, zamówienia i wpłaty.
 
 Wydanie 1.1.0 z 7 grudnia 2026 r. W obu instalatorach jest lokalna biblioteka 86 kompletów ilustracji 2D, 3D i MEP.

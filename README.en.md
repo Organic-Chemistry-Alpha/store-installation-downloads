@@ -10,6 +10,8 @@
 
 [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md)
 
+> **[OCA Science Studio](https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=en)** · Rotate a molecule in 3D and compare it with its electrostatic potential map. [Support the project on Patronite](https://patronite.pl/oca-science-studio). Contributions fund free chemistry education tools and model validation.
+
 Download the full installer for either store free of charge. Both packages are available without a GitHub account, an order or a contribution.
 
 Version 1.1.0, December 7, 2026. Both installers include 86 local sets of 2D, 3D and MEP illustrations.

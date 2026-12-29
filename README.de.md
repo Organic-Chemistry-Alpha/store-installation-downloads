@@ -10,6 +10,8 @@
 
 [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md)
 
+> **[OCA Science Studio](https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=de)** · Drehe ein Molekül in 3D und vergleiche es mit der Karte seines elektrostatischen Potenzials. [Unterstütze das Projekt auf Patronite](https://patronite.pl/oca-science-studio). Deine Beiträge finanzieren kostenlose Lernangebote für Chemie und die Überprüfung der Modelle.
+
 Laden Sie das vollständige Installationspaket für den gewünschten Shop kostenlos herunter. Beide Pakete sind ohne GitHub-Konto, Bestellung oder Zahlung erhältlich.
 
 Version 1.1.0 vom 7. Dezember 2026. Beide Installationspakete enthalten 86 lokale Bildsätze mit 2D-, 3D- und MEP-Ansicht.
